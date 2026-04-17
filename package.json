@@ -1,0 +1,37 @@
+{
+  "name": "eureka-cli",
+  "version": "1.0.0",
+  "description": "Eureka CLI orchestrates the deployment of a local Eureka-based development environment.",
+  "main": "dist/index.js",
+  "bin": {
+    "eureka-cli": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "lint": "eslint src --ext .ts",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@aws-sdk/client-ecr": "^3.700.0",
+    "axios": "^1.7.9",
+    "axios-retry": "^4.5.0",
+    "commander": "^12.1.0",
+    "dockerode": "^4.0.2",
+    "js-yaml": "^4.1.0",
+    "semver": "^7.6.3",
+    "simple-git": "^3.27.0",
+    "uuid": "^10.0.0",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/dockerode": "^3.3.32",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.10.2",
+    "@types/semver": "^7.5.8",
+    "@types/uuid": "^10.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}
